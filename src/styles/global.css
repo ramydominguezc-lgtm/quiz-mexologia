@@ -1,0 +1,90 @@
+/* ============================================================
+   GLOBAL — reset suave + tipografías oficiales
+   ============================================================ */
+
+/* Fuentes oficiales del branding (locales) */
+@font-face {
+  font-family: 'Damn';
+  src: url('/fonts/Damn-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'CenturyOfBrush';
+  src: url('/fonts/CenturyOfBrush-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--indio-negro);
+  color: var(--indio-blanco);
+  overflow-x: hidden;
+}
+
+#root {
+  max-width: 480px;
+  margin: 0 auto;
+  position: relative;
+  background: var(--indio-negro);
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+button {
+  font-family: inherit;
+  border: none;
+  cursor: pointer;
+  background: none;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Selección con verde de marca */
+::selection {
+  background: var(--indio-oro);
+  color: var(--indio-negro);
+}
+
+/* Scrollbar mínimo y on-brand */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--indio-verde); border-radius: 3px; }
+
+/* Utilidades tipográficas */
+.t-display { font-family: var(--font-display); letter-spacing: 0.5px; }
+.t-script  { font-family: var(--font-script);  letter-spacing: 0.5px; }
+.t-body    { font-family: var(--font-body); }
+
+.uppercase { text-transform: uppercase; }

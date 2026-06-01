@@ -1,0 +1,15 @@
+{
+  "name": "¿Qué Mexología Eres?",
+  "short_name": "MexoQuiz",
+  "description": "Descubre qué arquetipo mexólogo eres en 6 preguntas.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0E0E0E",
+  "theme_color": "#006040",
+  "lang": "es-MX",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/brand/logo-mexologia-verde.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

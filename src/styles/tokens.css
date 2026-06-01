@@ -1,0 +1,96 @@
+/* ============================================================
+   TOKENS DE DISEÑO — Indio Mexología
+   Paleta oficial extraída del Playbook Brandworld 18/Feb/2025
+   ============================================================ */
+
+:root {
+
+  /* ── Marca Indio Mexología ──────────────────────────────────
+     Verdes oficiales: Pantone 7728 C y 7740 C
+     Dorado oficial: Pantone 466 C
+     ──────────────────────────────────────────────────────────── */
+  --indio-verde:        #006040;   /* Pantone 7728 C — verde institucional */
+  --indio-verde-dk:     #005844;   /* sombra del verde */
+  --indio-verde-lt:     #006F44;   /* luz del verde */
+  --indio-verde-2:      #30A046;   /* Pantone 7740 C — verde secundario */
+  --indio-oro:          #C6AA76;   /* Pantone 466 C — dorado/beige */
+  --indio-oro-dk:       #B9975B;
+  --indio-oro-lt:       #D3BC8D;
+  --indio-negro:        #0E0E0E;
+  --indio-blanco:       #FFFFFF;
+  --indio-crema:        #F5F2EC;   /* crema suave para fondos claros */
+  --indio-gris:         #A2AAAD;   /* Pantone 429 */
+
+  /* ── Paleta secundaria (sabores) — del Playbook página 17 ─── */
+  --sabor-rosa:         #D0006F;   /* Pantone 226 C */
+  --sabor-naranja:      #CF7F00;   /* Pantone 145 C */
+  --sabor-naranja-dk:   #BE531C;   /* Pantone 167 C */
+  --sabor-lima:         #D0DF00;   /* Pantone 389 C */
+  --sabor-amarillo:     #FFCD00;   /* Pantone 116 C */
+  --sabor-rojo-dk:      #A4123F;   /* Pantone 7426 C */
+  --sabor-verde-dk:     #00843D;   /* Pantone 348 C */
+  --sabor-cafe:         #653024;   /* Pantone 483 C */
+  --sabor-verde-lt:     #43B02A;   /* Pantone 361 C */
+  --sabor-rojo:         #DA291C;   /* Pantone 485 C */
+
+  /* ── Arquetipos ─────────────────────────────────────────────
+     Cada uno toma su color principal de la paleta secundaria
+     ──────────────────────────────────────────────────────────── */
+
+  /* A — Guerrero Chamoyero (rojo profundo, intenso) */
+  --chamoy-dk:   #6E0A2A;
+  --chamoy:      #A4123F;          /* Pantone 7426 C */
+  --chamoy-md:   #DA291C;          /* Pantone 485 C */
+  --chamoy-lt:   #FAECE7;
+
+  /* B — Relajo Fresco (verde brillante, fresco) */
+  --fresco-dk:   #006030;
+  --fresco:      #00843D;          /* Pantone 348 C */
+  --fresco-md:   #43B02A;          /* Pantone 361 C */
+  --fresco-lt:   #E1F5EE;
+
+  /* C — Fuego Tropical (amarillo dorado, festivo) */
+  --fuego-dk:    #8B4500;
+  --fuego:       #CF7F00;          /* Pantone 145 C */
+  --fuego-md:    #FFCD00;          /* Pantone 116 C */
+  --fuego-lt:    #FAEEDA;
+
+  /* D — Noche Oscura (café profundo, refinado) */
+  --oscuro-dk:   #2A150E;
+  --oscuro:      #653024;          /* Pantone 483 C */
+  --oscuro-md:   #8C4F35;
+  --oscuro-lt:  #EFE5DD;
+
+  /* ── Tipografía ─────────────────────────────────────────────
+     Display: DAMN Regular (oficial) → Protest Anton (web fallback)
+     Script:  Century of Brush (oficial) → Protest Riot (web fallback)
+     Body:    Oswald (web sugerido por el playbook como reemplazo de Lektorat)
+     ──────────────────────────────────────────────────────────── */
+  --font-display: 'Damn', 'Protest Anton', 'Bebas Neue', 'Arial Black', sans-serif;
+  --font-script:  'CenturyOfBrush', 'Protest Riot', cursive;
+  --font-body:    'Oswald', 'Inter', 'Arial', sans-serif;
+
+  /* ── Espaciado ──────────────────────────────────────────── */
+  --space-xs:  4px;
+  --space-sm:  8px;
+  --space-md:  16px;
+  --space-lg:  24px;
+  --space-xl:  40px;
+  --space-2xl: 64px;
+
+  /* ── Bordes ─────────────────────────────────────────────── */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 100px;
+
+  /* ── Transiciones ───────────────────────────────────────── */
+  --transition-fast:   0.15s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow:   0.5s ease;
+
+  /* ── Sombras urbanas (efecto cartel/serigrafía) ─────────── */
+  --shadow-stencil: 4px 4px 0 rgba(0,0,0,0.85);
+  --shadow-soft:    0 8px 32px rgba(0,0,0,0.18);
+  --shadow-card:    0 4px 16px rgba(0,0,0,0.10);
+}
