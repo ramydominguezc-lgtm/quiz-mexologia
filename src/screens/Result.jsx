@@ -177,18 +177,6 @@ export default function Result({ archetype, onSeeRecipe, onRestart }) {
           {archetype.description}
         </p>
 
-        {/* Datos rápidos */}
-        <div
-          style={{
-            display: "grid",
-            gridTemplateColumns: "1fr 1fr",
-            gap: 8,
-            marginTop: 18,
-          }}
-        >
-          <DataPill label="TERRITORIO" value={archetype.territorio} color={c.dark} />
-          <DataPill label="DESTILADO" value={archetype.destilado} color={c.dark} />
-        </div>
       </div>
 
       {/* Acciones */}
